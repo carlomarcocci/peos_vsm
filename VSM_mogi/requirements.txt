@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+corner==2.2.2
+emcee==3.1.4
+pyshp==2.3.1
+cartopy==0.22.0
+pyproj==3.6.1
+geojson>=2.5,<3.1
+scipy==1.16.1
+pydeck==0.8.1b0
+geopandas==1.0.1

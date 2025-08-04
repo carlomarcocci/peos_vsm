@@ -1,0 +1,25 @@
+../work/test/test_geo #### output folder
+../work/data/2017/S1_ASC_20161214_20171227_sub_VSM.shp ../work/data/2017/S1_DSC_20161219_20171226_sub_VSM.shp
+None #### GNSS dataset with full path
+None #### leveling dataset with full path
+None #### EDM dataset with full path
+None #### tilt dataset with full path
+None #### strain dataset with full path
+1.0 #### weight of the InSAR dataset(s). Default is 1 if present, 0 if not
+0.0 #### weight of the GNSS dataset. Default is 1 if present, 0 if not
+0.0 #### weight of the leveling dataset(s). Default is 1 if present, 0 if not
+0.0 #### weight of the EDM dataset(s). Default is 1 if present, 0 if not
+0.0 #### weight of the tilt dataset(s). Default is 1 if present, 0 if not
+0.0 #### weight of the strain dataset(s). Default is 1 if present, 0 if not
+50000000000.0 #### shear modulus (Pa)
+0.25 #### Poisson coefficient
+1  #### number of sources (up to 10)
+0 #### id of the source (0:Mogi, 1:McTigue, 2:sill, 3:spheroid; 4:moment tensor; 5:rectangular dislocation)
+422000	432000 #### min and max of the East position of the source center (m, UTM projection)
+4515000	4525000 #### min and max of the North position of the source center (m, UTM projection)
+2000	5000 #### min and max of the depth of the source center (m, positive downward)
+1000000.0	20000000.0  #### min and max of the volume variation (or volume variation rate) (m3 or m3/yr)
+1 #### inversion tool (0:Neighbourhood Algorithm, 1:Bayesian Inference)
+10 20 #### 0:first parameter:number of samples, second parameter:number of resamples, 1:first parameter:number of random walks, second parameter:width of bins
+5000 #### 0:number of iterations, 1:number of steps in each random walk
+1000 #### number of burn-in models for the plots
